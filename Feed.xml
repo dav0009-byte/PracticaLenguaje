@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0">
+    
+    <canal>
+        
+        <titulo>Noticias de Tecnología y Videojuegos</titulo>
+        
+        <enlace>https://ejemplo.com</enlace>
+        
+        <descripcion>Canal RSS sobre novedades de tecnología y videojuegos.</descripcion>
+        
+        <idioma>es-es</idioma>
+        
+        <fechaActualizacion>Wed, 20 May 2026 10:00:00 GMT</fechaActualizacion>
+        
+        <entrada>
+            
+            <titulo>Lanzamiento de una nueva consola portátil</titulo>
+            
+            <enlace>https://ejemplo.com/consola</enlace>
+            
+            <descripcion>La nueva consola incluye mejores gráficos y batería.</descripcion>
+            
+            <fechaPublicacion>Wed, 20 May 2026 09:00:00 GMT</fechaPublicacion>
+            
+            <autor>autor@ejemplo.com</autor>
+            
+            <categoria>Videojuegos</categoria>
+            
+            <identificador>1</identificador>
+            
+        </entrada>
+        
+        <entrada>
+            
+            <titulo>Actualización importante de Windows</titulo>
+            
+            <enlace>https://ejemplo.com/windows</enlace>
+            
+            <descripcion>Microsoft mejora la seguridad del sistema operativo.</descripcion>
+            
+            <fechaPublicacion>Tue, 19 May 2026 15:00:00 GMT</fechaPublicacion>
+            
+            <autor>autor@ejemplo.com</autor>
+            
+            <categoria>Tecnología</categoria>
+            
+            <identificador>2</identificador>
+            
+        </entrada>
+        
+        <entrada>
+            
+            <titulo>Nuevos móviles con inteligencia artificial</titulo>
+            
+            <enlace>https://ejemplo.com/moviles</enlace>
+            
+            <descripcion>Los nuevos smartphones incorporan IA avanzada.</descripcion>
+            
+            <fechaPublicacion>Mon, 18 May 2026 11:30:00 GMT</fechaPublicacion>
+            
+            <autor>autor@ejemplo.com</autor>
+            
+            <categoria>Smartphones</categoria>
+            
+            <identificador>3</identificador>
+            
+        </entrada>
+        
+        <entrada>
+            
+            <titulo>El videojuego más esperado del año</titulo>
+            
+            <enlace>https://ejemplo.com/juego</enlace>
+            
+            <descripcion>Se anuncia oficialmente la fecha de lanzamiento.</descripcion>
+            
+            <fechaPublicacion>Sun, 17 May 2026 18:00:00 GMT</fechaPublicacion>
+            
+            <autor>autor@ejemplo.com</autor>
+            
+            <categoria>Gaming</categoria>
+            
+            <identificador>4</identificador>
+            
+        </entrada>
+        
+        <entrada>
+            
+            <titulo>Avances en realidad virtual</titulo>
+            
+            <enlace>https://ejemplo.com/vr</enlace>
+            
+            <descripcion>Las nuevas gafas VR ofrecen mayor realismo.</descripcion>
+            
+            <fechaPublicacion>Sat, 16 May 2026 12:00:00 GMT</fechaPublicacion>
+            
+            <autor>autor@ejemplo.com</autor>
+            
+            <categoria>Tecnología</categoria>
+            
+            <identificador>5</identificador>
+            
+        </entrada>
+        
+    </canal>
+    
+</rss>
